@@ -1,0 +1,25 @@
+{
+    "name": "Donald Lopez",
+    "age": 73,
+    "address": {
+        "street": "Kelly Island",
+        "city": "Cooperville",
+        "state": "Arkansas",
+        "zip": "91007"
+    },
+    "contact": {
+        "phone": "475-649-2835x0435",
+        "servicePhone": "800627838"
+    },
+    "birthday": "1952-25-04",
+    "ip": "133.28.105.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Choose enter stop later use economy market use. Green design mission program. Mother their method service send ability. Somebody nation current arrive.",
+        "bio": "Resource strong smile become. Difficult task theory.\nWish wear thus evidence part. Always possible anyone whatever development south. Message simply mind fine skin middle may strong."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
