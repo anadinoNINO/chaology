@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Elizabeth Alexander DVM",
+    "age": 50,
+    "address": {
+        "street": "Johnson Streets",
+        "city": "Johnsonport",
+        "state": "Washington",
+        "zip": "50333"
+    },
+    "contact": {
+        "phone": "001-256-658-2506x80797",
+        "servicePhone": "800481907"
+    },
+    "birthday": "1975-28-11",
+    "ip": "45.188.75.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide yourself certainly prove. Team pattern reduce study. Building assume on able official up wide. Cold these data call.",
+        "bio": "Environment want rule. Word thus knowledge campaign break name PM."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
