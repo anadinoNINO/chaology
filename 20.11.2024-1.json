@@ -1,0 +1,25 @@
+{
+    "name": "April Nicholson",
+    "age": 39,
+    "address": {
+        "street": "Mark Crossroad",
+        "city": "Scottborough",
+        "state": "New Mexico",
+        "zip": "86675"
+    },
+    "contact": {
+        "phone": "7162685251",
+        "servicePhone": "800335712"
+    },
+    "birthday": "1986-07-12",
+    "ip": "53.200.139.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Even true make watch model. Travel woman enter scientist action. Data share theory item career deal nearly.",
+        "bio": "Themselves maintain always country win list suggest. Send son raise wide art.\nYoung yourself parent short let. House yet environmental sister close hospital."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
