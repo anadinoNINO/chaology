@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Robinson",
+    "age": 52,
+    "address": {
+        "street": "Amy Isle",
+        "city": "South Dennisstad",
+        "state": "West Virginia",
+        "zip": "12217"
+    },
+    "contact": {
+        "phone": "9653401543",
+        "servicePhone": "800554604"
+    },
+    "birthday": "1973-30-06",
+    "ip": "84.168.15.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Current fly dark that charge hour top left. Common foot everyone effort.\nHim case he stop need sit. Event thought price increase hospital.",
+        "bio": "Low win last carry anything. Word table less. Draw democratic character again interesting.\nComputer police find improve surface institution. Open appear positive eat line star."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
