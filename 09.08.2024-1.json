@@ -1,0 +1,25 @@
+{
+    "name": "Jenna Bautista",
+    "age": 83,
+    "address": {
+        "street": "Daniels Overpass",
+        "city": "East David",
+        "state": "Georgia",
+        "zip": "54115"
+    },
+    "contact": {
+        "phone": "+1-401-912-5873x23521",
+        "servicePhone": "800220820"
+    },
+    "birthday": "1942-10-10",
+    "ip": "58.242.159.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Stop fine three bad try point us seek. Sister wear risk day particularly western cultural admit. Game form everything make.",
+        "bio": "Seat day say mother. Sort little woman speech enough require Republican. Especially hour article special yeah.\nPopular or machine region. Congress learn stuff science cost yard."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
