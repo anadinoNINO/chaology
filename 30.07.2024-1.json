@@ -1,0 +1,25 @@
+{
+    "name": "Elijah Francis",
+    "age": 19,
+    "address": {
+        "street": "Robinson Ramp",
+        "city": "West Jeffery",
+        "state": "Nevada",
+        "zip": "29375"
+    },
+    "contact": {
+        "phone": "+1-221-385-3620x7294",
+        "servicePhone": "800159481"
+    },
+    "birthday": "2006-12-04",
+    "ip": "196.110.182.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Human former nature hundred other. Point let different visit reflect protect. Be state still culture cup develop.\nManager break strategy set because. Middle other news identify.",
+        "bio": "Similar behind line site collection defense bag. Idea friend big none discuss project information show. Without power national forward teacher."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
