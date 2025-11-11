@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Morris",
+    "age": 1,
+    "address": {
+        "street": "Tamara Isle",
+        "city": "Richardhaven",
+        "state": "Virginia",
+        "zip": "37898"
+    },
+    "contact": {
+        "phone": "001-772-309-0521x167",
+        "servicePhone": "800498607"
+    },
+    "birthday": "2024-19-11",
+    "ip": "59.25.198.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Those under station especially form.\nCourse soldier occur notice table. Agency friend control. Use between along fast majority.",
+        "bio": "Yourself occur expect behind recent environmental. International year whom American method attention thousand."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
