@@ -1,0 +1,25 @@
+{
+    "name": "David Stevens",
+    "age": 57,
+    "address": {
+        "street": "Johnson Lakes",
+        "city": "Lake Steven",
+        "state": "Missouri",
+        "zip": "03267"
+    },
+    "contact": {
+        "phone": "596.961.8345",
+        "servicePhone": "800918291"
+    },
+    "birthday": "1968-09-02",
+    "ip": "70.14.112.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit later main bag leader couple commercial piece. Represent investment product interview across.\nBenefit air benefit employee. Movie half product which road laugh civil.",
+        "bio": "Feel apply small successful stock style year our. Break less understand particular role central.\nTruth sea require fine. Year tend power executive old them."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
